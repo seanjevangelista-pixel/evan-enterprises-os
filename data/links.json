@@ -22,7 +22,7 @@
       "desc": "Editing, workflow & automation help",
       "url": "https://discord.com/users/644541207095017502",
       "color": "lilac",
-      "icon": "brand-discord"
+      "icon": "/links/logos/discord.svg"
     },
     {
       "slug": "creators",
@@ -40,7 +40,7 @@
       "desc": "iMessage or SMS · (512) 876-9751",
       "url": "sms:+15128769751",
       "color": "mint",
-      "icon": "brand-imessage"
+      "icon": "/links/logos/imessage.svg"
     },
     {
       "slug": "email",
@@ -49,7 +49,7 @@
       "desc": "seanjevangelista@gmail.com",
       "url": "mailto:seanjevangelista@gmail.com",
       "color": "pink",
-      "icon": "brand-gmail"
+      "icon": "/links/logos/gmail.svg"
     },
     {
       "slug": "tiktok",
@@ -58,7 +58,7 @@
       "desc": "@seanevangelista_",
       "url": "https://www.tiktok.com/@seanevangelista_",
       "color": "pink",
-      "icon": "brand-tiktok"
+      "icon": "/links/logos/tiktok.svg"
     },
     {
       "slug": "instagram",
@@ -67,7 +67,7 @@
       "desc": "@officialseanjayme",
       "url": "https://www.instagram.com/officialseanjayme",
       "color": "pink",
-      "icon": "brand-instagram"
+      "icon": "/links/logos/instagram.svg"
     },
     {
       "slug": "youtube",
@@ -76,7 +76,7 @@
       "desc": "@seanjevangelista",
       "url": "https://www.youtube.com/@seanjevangelista",
       "color": "pink",
-      "icon": "brand-youtube"
+      "icon": "/links/logos/youtube.svg"
     },
     {
       "slug": "linkedin",
@@ -85,7 +85,7 @@
       "desc": "Connect with me",
       "url": "https://www.linkedin.com/in/seanjevangelista/",
       "color": "blue",
-      "icon": "brand-linkedin"
+      "icon": "/links/logos/linkedin.svg"
     },
     {
       "slug": "portfolio",

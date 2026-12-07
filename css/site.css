@@ -549,9 +549,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 a.lnk:hover{background:var(--raised);border-color:var(--hair-2)}
 a.lnk:active{transform:scale(.99)}
 .lnk-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:8px;background:var(--raised);color:var(--text-2)}
-.lnk-ic img{width:22px;height:22px;object-fit:contain}
+.lnk-ic img{width:26px;height:26px;object-fit:contain}
 .lnk-ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.lnk-ic svg.brand{fill:currentColor;stroke:none}
 .lnk-t{flex:1;min-width:0;display:flex;flex-direction:column}
 .lnk-name{font-size:16px;font-weight:500;line-height:24px}
 .lnk-desc{color:var(--text-2);font-size:13px;line-height:20px}

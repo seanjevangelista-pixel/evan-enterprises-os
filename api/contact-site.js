@@ -14,8 +14,8 @@ export default async function handler(req, res) {
 
   const { name, business, phone, email, service, message, city, propertyType, budget } = req.body || {};
 
-  if (!name || !email || !service) {
-    return res.status(400).json({ error: 'Missing required fields: name, email, service' });
+  if (!name || !(email || phone) || !service) {
+    return res.status(400).json({ error: 'Missing required fields: name, email or phone, service' });
   }
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -91,10 +91,12 @@ export default async function handler(req, res) {
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; color: #64748B;">Phone</td>
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0;">${escHtml(phone)}</td>
         </tr>` : ''}
+        ${email ? `
         <tr>
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; color: #64748B;">Email</td>
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0;"><a href="mailto:${escHtml(email)}" style="color: #1D4ED8;">${escHtml(email)}</a></td>
         </tr>
+        ` : ''}
         <tr>
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; color: #64748B;">Interested in</td>
           <td style="padding: 10px 0; border-bottom: 1px solid #E2E8F0; font-weight: 500; color: #1D4ED8;">${escHtml(service)}</td>

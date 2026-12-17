@@ -603,3 +603,5 @@ a.lnk:hover .lnk-go{transform:translateX(2px);color:var(--text)}
 .consent{margin-top:12px}
 .callbar{display:none}
 @media(max-width:760px){.callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,13,20,.94);border-top:var(--line)}body:has(.callbar){padding-bottom:calc(65px + env(safe-area-inset-bottom,0px))}}
+
+.work-cta{margin-bottom:40px}
